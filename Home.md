@@ -1,56 +1,56 @@
-# Draft estructure
+# Draft structure
 
-Tittle of the landing page
+Title of the landing page
 
-- Menu anchors
+-Menu anchors
 
-- Llamada la acción content
-  - Title
-  - Text
-  - Call to action
-  - Image
+- Call to action content
+   -Title
+   -Text
+   - Call to action
+   - Image
 
 - Sponsors
-  - Images
+   -images
 - Featured Features
-  List of icons with descriptions
+   List of icons with descriptions
 
-- Nuestros beneficios
-  - Imagenes
-  - Texto
-  - List items
+- Our benefits
+   - Images
+   - Text
+   -List items
 
-- our starts
-  - Title
-  - Stats
-    - Number
-    - Title
-  - Call to action
-  - Image
-- our features
-  Grid of 4 items odd even stlye
-  - Image
-  - Title
-  - Texto
-  - Call to action
-- our product
-  grid products four items
-  - Image
-  - Raiting
-  - Name
-  - Price and promo
-  - Call to action
+-our starts
+   -Title
+   - Stats
+     -Number
+     -Title
+   - Call to action
+   - Image
+-our features
+   Grid of 4 items odd even style
+   - Image
+   -Title
+   - Text
+   - Call to action
+- our products
+   grid products four items
+   - Image
+   - Rating
+   - Name
+   - Price and promo
+   - Call to action
 - Invitation
-  - Text
-  - Image
-  - Call to action
+   -Text
+   - Image
+   - Call to action
 
 
-Footer
+footer
 
-- Text
+-Text
 - Social icons (Configuration in the theme settings)
 - About menu (Configuration in the theme settings)
 - Company Menu (Configuration in the theme settings)
 - Get in touch (Webform subscription)
-- Copyright
+-Copyright
