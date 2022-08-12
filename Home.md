@@ -68,3 +68,5 @@ Title of the landing page
 * `<i class="fa-brands fa-facebook-f"></i>`
 * `<i class="fa-brands fa-instagram"></i>`
 * `<i class="fa-brands fa-twitter"></i>`
+
+# Drupal structure
