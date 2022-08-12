@@ -2,32 +2,32 @@
 
 Title of the landing page
 
--Menu anchors
+- Menu anchors
 
 - Call to action content
-   -Title
-   -Text
+   - Title
+   - Text
    - Call to action
    - Image
 
 - Sponsors
-   -images
+   - images
 - Featured Features
    List of icons with descriptions
 
 - Our benefits
    - Images
    - Text
-   -List items
+   - List items
 
--our starts
-   -Title
+- our starts
+   - Title
    - Stats
-     -Number
-     -Title
+     - Number
+     - Title
    - Call to action
    - Image
--our features
+- our features
    Grid of 4 items odd even style
    - Image
    -Title
@@ -41,14 +41,14 @@ Title of the landing page
    - Price and promo
    - Call to action
 - Invitation
-   -Text
+   - Text
    - Image
    - Call to action
 
 
 footer
 
--Text
+- Text
 - Social icons (Configuration in the theme settings)
 - About menu (Configuration in the theme settings)
 - Company Menu (Configuration in the theme settings)
