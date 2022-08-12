@@ -1,9 +1,10 @@
 # Draft structure
-
+## Header
 Title of the landing page
 
 - Menu anchors
 
+## Content
 - Call to action content
    - Title
    - Text
@@ -11,42 +12,42 @@ Title of the landing page
    - Image
 
 - Sponsors
-   - images
+   - Images
 - Featured Features
-   List of icons with descriptions
+  - List of icons with descriptions
 
-- Our benefits
+- Section Our benefits
    - Images
    - Text
    - List items
 
-- our starts
+- Section Our starts
    - Title
    - Stats
      - Number
      - Title
    - Call to action
    - Image
-- our features
+- Section Our features
    Grid of 4 items odd even style
    - Image
    -Title
    - Text
    - Call to action
-- our products
+- Section Our products
    grid products four items
    - Image
    - Rating
    - Name
    - Price and promo
    - Call to action
-- Invitation
+- Section Invitation
    - Text
    - Image
    - Call to action
 
 
-footer
+## Footer
 
 - Text
 - Social icons (Configuration in the theme settings)
