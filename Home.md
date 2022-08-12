@@ -58,13 +58,13 @@ Title of the landing page
 
 # Name of iconos
 
-<i class="fa-solid fa-truck"></i>
-<i class="fa-solid fa-star"></i>
-<i class="fa-solid fa-right-long"></i>
-<i class="fa-solid fa-wallet"></i>
-<i class="fa-solid fa-percent"></i>
-<i class="fa-solid fa-headphones-simple"></i>
-<i class="fa-solid fa-check"></i>
-<i class="fa-brands fa-facebook-f"></i>
-<i class="fa-brands fa-instagram"></i>
-<i class="fa-brands fa-twitter"></i>
+`<i class="fa-solid fa-truck"></i>`
+`<i class="fa-solid fa-star"></i>`
+`<i class="fa-solid fa-right-long"></i>`
+`<i class="fa-solid fa-wallet"></i>`
+`<i class="fa-solid fa-percent"></i>`
+`<i class="fa-solid fa-headphones-simple"></i>`
+`<i class="fa-solid fa-check"></i>`
+`<i class="fa-brands fa-facebook-f"></i>`
+`<i class="fa-brands fa-instagram"></i>`
+`<i class="fa-brands fa-twitter"></i>`
