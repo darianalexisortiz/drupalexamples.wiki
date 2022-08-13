@@ -70,3 +70,11 @@ Title of the landing page
 * `<i class="fa-brands fa-twitter"></i>`
 
 # Drupal structure
+
+ - Content type Landing Page
+  - Title
+  - Social links
+
+ - Paragraph
+
+
